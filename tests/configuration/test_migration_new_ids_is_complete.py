@@ -69,6 +69,7 @@ IDS_OF_HUE = {"hue.entertainment_id", "hue.hue_application_id"}
 IDS_IN_INTEGRATION_DATA = {
     "spotify": "its keys are scenes",
     "qlc": "a scene in the filter of an event",
+    "dmx_input": "the virtual that a mapping controls",
     "mqtt": None,
     "mqtt_hass": None,
 }
